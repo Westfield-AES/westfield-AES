@@ -39,3 +39,6 @@ await Promise.all(
 );
 
 console.log(`Packaged ${pages.length} pages and production assets in public/.`);
+
+// Keep Google Search Console verification available across deployments.
+await copyFile(new URL("googlef68515f8ec5dc4d6.html", projectRoot), new URL("googlef68515f8ec5dc4d6.html", outputDirectory));
